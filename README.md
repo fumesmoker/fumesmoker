@@ -3,6 +3,9 @@
 I build small, complete apps: a music player, a Discord bot that tracks ranked games, a drawing tool for my phone.
 Mostly Rust and Python, with plain web when that's all a thing needs.
 
+I do use Ai in order to make the workload easy and I am learning to adapt for the future, as debugging with Ai is likely to be the future of coding, as well
+as minimising actual work and making everything more efficient. 
+
 <br>
 
 ---
