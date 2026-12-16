@@ -55,9 +55,13 @@ It's one HTML file with no account and no upload, and it works offline once it's
 
 <br>
 
+<img align="left" src="assets/lumenbot.png" width="72" alt="LumenBot">
+
 ### LumenBot
 
 A Discord and Twitch bot for League of Legends and Valorant.
+
+<br clear="left">
 
 It posts every ranked game in your server with the LP or RR it won or lost. It also keeps stats and a server leaderboard, and answers `!rank` and `!lastgame` in Twitch chat.
 
