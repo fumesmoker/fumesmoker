@@ -1,42 +1,72 @@
-### Mihai
+# Mihai
 
-I build small, complete apps: a music player, a Discord bot that tracks ranked games, a drawing tool for my phone. Mostly Rust and Python, with plain web when that's all a thing needs.
+I build small, complete apps: a music player, a Discord bot that tracks ranked games, a drawing tool for my phone.
+Mostly Rust and Python, with plain web when that's all a thing needs.
 
 <br>
 
-<img align="left" src="assets/lumen.png" width="64" alt="Lumen">
+---
 
-**[Lumen](https://github.com/fumesmoker/lumen-music-releases)**  
+<br>
+
+<img align="left" src="assets/lumen.png" width="72" alt="Lumen">
+
+### [Lumen](https://github.com/fumesmoker/lumen-music-releases)
+
 A music player for Windows, written in Rust.
 
 <br clear="left">
 
-Lumen draws its own interface on the GPU, without a browser engine underneath, so it opens quickly and stays light. It plays your local library (MP3, FLAC, WAV, OGG, M4A) alongside podcasts and imported playlists. The parts I'm proudest of:
+Lumen draws its own interface on the GPU, without a browser engine underneath, so it opens quickly and stays light. It plays your local library (MP3, FLAC, WAV, OGG, M4A) alongside podcasts and imported playlists.
+
+The parts I'm proudest of:
 
 - a DJ mode that blends each song into the next on the beat, with the tempo matched
 - timed lyrics, plus a karaoke view that fills the window
 - a small iPod-style mode with a working click wheel
 
-It also has themes, an equaliser, friends with listen-along, and signed auto-updates. The source is private for now. Builds are on the [releases page](https://github.com/fumesmoker/lumen-music-releases/releases/latest).
+It also has themes, an equaliser, friends with listen-along, and signed auto-updates.
+
+**[Download Lumen →](https://github.com/fumesmoker/lumen-music-releases/releases/latest)**
 
 <br>
 
-<img align="left" src="assets/trace.png" width="64" alt="Trace">
+---
 
-**[Trace](https://github.com/fumesmoker/trace)**  
+<br>
+
+<img align="left" src="assets/trace.png" width="72" alt="Trace">
+
+### [Trace](https://github.com/fumesmoker/trace)
+
 Hold your phone over paper and draw what's on the screen.
 
 <br clear="left">
 
-Pick a picture and it floats over your live camera, half see-through, so you can trace it with a pencil. You can pinch to line it up, lock it in place, or turn a photo into line art. It's one HTML file with no account and no upload, and it works offline once it's added to your home screen. [Open it on your phone →](https://fumesmoker.github.io/trace/)
+Pick a picture and it floats over your live camera, half see-through, so you can trace it with a pencil. Pinch to line it up, lock it in place, or turn a photo into line art.
+
+It's one HTML file with no account and no upload, and it works offline once it's added to your home screen.
+
+**[Open it on your phone →](https://fumesmoker.github.io/trace/)**
 
 <br>
 
-**LumenBot**  
+---
+
+<br>
+
+### LumenBot
+
 A Discord and Twitch bot for League of Legends and Valorant.
 
-It posts every ranked game in your server with the LP or RR it won or lost. It also keeps stats and a server leaderboard, and answers `!rank` and `!lastgame` in Twitch chat. Riot's match data doesn't say how much LP a game was worth, so the bot works it out itself, promotions and dodges included. It's written in Python with SQLite and isn't public yet.
+It posts every ranked game in your server with the LP or RR it won or lost. It also keeps stats and a server leaderboard, and answers `!rank` and `!lastgame` in Twitch chat.
+
+Riot's match data doesn't say how much LP a game was worth, so the bot works it out itself, promotions and dodges included.
+
+<sub>Python · SQLite · not public yet</sub>
 
 <br>
 
-<sub>Rust · Python · JavaScript · SQLite · PowerShell</sub>
+---
+
+<p align="center"><sub>Rust · Python · JavaScript · SQLite · PowerShell</sub></p>
