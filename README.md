@@ -76,4 +76,22 @@ Riot's match data doesn't say how much LP a game was worth, so the bot works it 
 
 ---
 
+<br>
+
+<img align="left" src="assets/lumenhub.png" width="72" alt="LumenHub">
+
+### [LumenHub](https://github.com/fumesmoker/lumenhub)
+
+A live status page for everything above.
+
+<br clear="left">
+
+Each project gets a card that checks whether it's online and how fast it answers, right from your browser, with this profile alongside it. One HTML file, black and grey, no build step.
+
+**[Open LumenHub →](https://fumesmoker.github.io/lumenhub/)**
+
+<br>
+
+---
+
 <p align="center"><sub>Rust · Python · JavaScript · SQLite · PowerShell</sub></p>
