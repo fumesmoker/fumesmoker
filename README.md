@@ -77,6 +77,8 @@ A **camera tracing app for drawing**. Pick an image and it floats over your phon
 - 📷 Switch between cameras; hide the controls for a clean view
 - 📲 Installable as an app (PWA) that works offline, in a single dependency-free HTML file
 
+👉 **[Try Trace](https://fumesmoker.github.io/trace/)** on your phone · [source](https://github.com/fumesmoker/trace)
+
 ---
 
 ## 📂 Projects
@@ -86,7 +88,7 @@ A **camera tracing app for drawing**. Pick an image and it floats over your phon
 | [**lumen-music-releases**](https://github.com/fumesmoker/lumen-music-releases) | Public downloads and release notes for Lumen | Releases |
 | **lumen-music** *(private)* | Source code for the Lumen player and its server | Rust · PowerShell |
 | **LumenBot** | Discord and Twitch bot tracking League and Valorant ranked progress | Python · SQLite |
-| **Trace** | Camera tracing web app for drawing | JavaScript · PWA |
+| [**Trace**](https://github.com/fumesmoker/trace) | Camera tracing web app for drawing ([live](https://fumesmoker.github.io/trace/)) | JavaScript · PWA |
 
 ---
 
