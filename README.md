@@ -95,3 +95,4 @@ Each project gets a card that checks whether it's online and how fast it answers
 ---
 
 <p align="center"><sub>Rust · Python · JavaScript · SQLite · PowerShell</sub></p>
+<p align="center"><sub><a href="https://fakecrime.bio/fumy">fakecrime.bio/fumy</a></sub></p>
