@@ -60,17 +60,25 @@ It's one HTML file with no account and no upload, and it works offline once it's
 
 <img align="left" src="assets/lumenbot.png" width="72" alt="LumenBot">
 
-### LumenBot
+### [LumenBot](https://github.com/fumesmoker/lumenbot)
 
 A Discord and Twitch bot for League of Legends and Valorant.
 
 <br clear="left">
 
-It posts every ranked game in your server with the LP or RR it won or lost. It also keeps stats and a server leaderboard, and answers `!rank` and `!lastgame` in Twitch chat.
+It posts every ranked game in your server with the LP or RR it won or lost. It also keeps stats and a server leaderboard, and answers `!rank`, `!today` and `!lastgame` in Twitch chat.
 
 Riot's match data doesn't say how much LP a game was worth, so the bot works it out itself, promotions and dodges included.
 
-<sub>Python · SQLite · not public yet</sub>
+The parts I'm proudest of:
+
+- a Twitch side with custom commands, timers, and a dashboard your mods can use too
+- jumpscare sounds that chat sets off, played straight into OBS
+- a pro-player check that spots streamers and pros in your lobby
+
+It's open-source under MIT.
+
+**[Add it to Discord →](https://lumenbot.2-28-43-112.sslip.io/)** &nbsp;·&nbsp; **[Source code →](https://github.com/fumesmoker/lumenbot)**
 
 <br>
 
