@@ -86,19 +86,19 @@ It's open-source under MIT.
 
 <br>
 
-<img align="left" src="assets/bobbled.png" width="72" alt="Bobbled">
+<img align="left" src="assets/glimself.png" width="72" alt="Glimself">
 
-### [Bobbled](https://github.com/fumesmoker/bobbled)
+### [Glimself](https://github.com/fumesmoker/glimself)
 
 Upload a photo and see yourself as a character.
 
 <br clear="left">
 
-A demo of a site that turns your photo into a 3D-style character, with a before and after slider, then into a short video. The pictures, videos and checkout are stand-ins for now while the real services get connected.
+A demo of a site that turns your photo into a 3D-style character, with a before and after slider, then into a short video. The pictures are real AI. The videos and checkout are stand-ins for now while the real services get connected.
 
 It's plain HTML, CSS and JavaScript with a small Node server and no packages to install.
 
-**[Source code →](https://github.com/fumesmoker/bobbled)**
+**[Source code →](https://github.com/fumesmoker/glimself)**
 
 <br>
 
